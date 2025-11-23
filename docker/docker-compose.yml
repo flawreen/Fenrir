@@ -1,0 +1,18 @@
+services:
+  backend:
+    build: .
+    container_name: ucenic_backend
+    command: python ucenic.py
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+
+  webui:
+    build: .
+    container_name: open_webui
+    command: open-webui serve
+    ports:
+      - "8080:8080"
+    depends_on:
+      - backend
+    restart: unless-stopped

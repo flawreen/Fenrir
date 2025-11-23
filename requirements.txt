@@ -1,0 +1,6 @@
+open-webui
+fastapi
+uvicorn
+langchain-anthropic
+langchain_core
+pydantic
