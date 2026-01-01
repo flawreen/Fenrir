@@ -5,6 +5,7 @@ from langchain_core.messages import HumanMessage, SystemMessage
 from dotenv import load_dotenv
 from os import getenv
 from config import MODEL, SYSTEM_PROMPT
+import uvicorn
 
 load_dotenv()
 

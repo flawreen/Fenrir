@@ -1,6 +1,8 @@
 services:
   backend:
-    build: .
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
     container_name: ucenic_backend
     command: python ucenic.py
     ports:
@@ -8,7 +10,9 @@ services:
     restart: unless-stopped
 
   webui:
-    build: .
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
     container_name: open_webui
     command: open-webui serve
     ports:
